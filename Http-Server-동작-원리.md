@@ -12,7 +12,7 @@ function onRequest(request, response) {
     response.end();
 }
 http.createServer(onRequest).listen(8888);                     // 서버 인스턴스 생성시에 함수를 전달 -> 리스너를 등록해줌
-<pre> 
+</pre>
 익명함수 방식
 <pre>
 var http = require('http');
